@@ -228,7 +228,11 @@ export default function AdminDashboard({userEmail}:{userEmail:string}){
       {error&&<p className="alert error" role="alert">{error}</p>}{notice&&<p className="alert success" role="status">{notice}</p>}
       {tab==="planning"&&<><section className="month-head">
         <div className="month-nav"><button className="secondary" onClick={()=>changeMonth(-1)}>‹</button><h2>{title}</h2><button className="secondary" onClick={()=>changeMonth(1)}>›</button></div>
-        <button className="primary" disabled={loading||busy} onClick={()=>void generateMonth()}>{plan?"Vérifier / compléter le mois":"Générer le mois"}</button></section>
+        <div className="planning-month-actions">
+          {plan&&<a className="secondary planning-print-link" href={`/administration/imprimer?mois=${monthKey.slice(0,7)}`}
+            target="_blank" rel="noopener noreferrer">Aperçu / PDF du mois</a>}
+          <button className="primary" disabled={loading||busy} onClick={()=>void generateMonth()}>{plan?"Vérifier / compléter le mois":"Générer le mois"}</button>
+        </div></section>
         <section className="stats"><div><b>{meetings.length}</b>Réunions</div><div><b>{assignments.length}</b>Responsabilités</div><div><b>{pending}</b>À confirmer</div><div><b>{confirmed}</b>Confirmées</div></section>
         {loading?<p>Chargement du planning…</p>:!plan?<section className="card empty"><h2>Aucun planning pour ce mois</h2><p>Utilise « Générer le mois » pour créer toutes les réunions et leurs quatre fonctions.</p></section>:
         <>{replacementCount>0&&<p className="alert replacement-notice">{replacementCount} responsabilité(s) approuvée(s) attendent une réattribution. Elles sont signalées « À réattribuer ».</p>}<p className="muted">{empty} fonction(s) sans intervenant. Une personne peut assurer plusieurs fonctions.</p>
