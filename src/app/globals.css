@@ -160,3 +160,220 @@
 .response-brand small{color:#f0c77e}
 .reminder-whatsapp{background:#e5f6e8}
 @media print{.assembly-logo{background:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+/* ============================================================
+   Identité La Foi Victorieuse — palette du site officiel.
+   Bleu marine, beige crème et accents saumon; logo inchangé.
+   ============================================================ */
+:root{
+  --fv-navy:#243f63;
+  --fv-deep:#1c314d;
+  --fv-blue-soft:#395d80;
+  --fv-cream:#fff2c8;
+  --fv-cream-pale:#fff9e9;
+  --fv-canvas:#f7f7f3;
+  --fv-coral:#d4877e;
+  --fv-coral-deep:#9b5048;
+  --fv-ink:#26364a;
+  --fv-slate:#617185;
+  --fv-border:#e4e6df;
+  --fv-white:#ffffff;
+  color-scheme:light;
+  background:var(--fv-canvas);
+  color:var(--fv-ink);
+}
+html,body{background:var(--fv-canvas);color:var(--fv-ink)}
+h1,h2,h3{color:var(--fv-deep)}
+.muted{color:var(--fv-slate)}
+.eyebrow{color:var(--fv-coral-deep)}
+a{color:var(--fv-navy)}
+a:hover{color:var(--fv-deep)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--fv-coral);
+  outline-offset:3px;
+}
+.primary,.print-action{
+  background:var(--fv-navy);
+  color:var(--fv-white);
+  box-shadow:0 2px 6px #1c314d18;
+}
+.primary:hover:not(:disabled),.print-action:hover:not(:disabled){
+  background:var(--fv-deep);
+}
+.secondary,.action-link,.planning-print-link{
+  background:var(--fv-cream-pale);
+  border:1px solid #d6cda9;
+  color:var(--fv-deep);
+}
+.secondary:hover:not(:disabled),.action-link:hover,.planning-print-link:hover{
+  background:var(--fv-cream);
+  border-color:#cdbb8b;
+  color:var(--fv-deep);
+}
+.text-link{color:var(--fv-navy)}
+.checkline input,.group-check input{accent-color:var(--fv-navy)}
+.role-groups{border-color:#e1dcc5}
+.role-edit,.response-change{background:var(--fv-cream-pale)}
+.stack input,.role-row select,.hours input,.country-edit-label input,.response-change textarea,
+.monitor-toolbar input{
+  background:var(--fv-white);
+  border-color:#cbd1d7;
+  color:var(--fv-ink);
+}
+.stack input:focus,.role-row select:focus,.hours input:focus,.country-edit-label input:focus{
+  border-color:var(--fv-blue-soft);
+}
+
+.sidebar{
+  background:linear-gradient(180deg,var(--fv-navy) 0%,var(--fv-deep) 100%);
+  border-right:3px solid #e6d39e;
+  color:var(--fv-white);
+}
+.sidebar-brand .assembly-name{
+  color:#f8dfaa!important;
+  letter-spacing:.045em;
+}
+.sidebar-brand small,.bottom small{color:#d5dfeb}
+.nav button{color:#eef2f6}
+.nav button.selected,.nav button:hover{
+  background:#3c6084;
+  color:#fff;
+  box-shadow:inset 3px 0 0 #f1d59d;
+}
+.sidebar .bottom .secondary{
+  background:var(--fv-cream);
+  border-color:#e1ca95;
+  color:var(--fv-deep);
+}
+.sidebar-logo,.login-logo,.response-logo,.print-logo{
+  background:#fff;
+  border:2px solid #f0dfb6;
+  box-shadow:0 1px 5px #172a4114;
+}
+.main{
+  background:linear-gradient(145deg,#fafbf9 0%,var(--fv-canvas) 75%);
+}
+.main>header{
+  padding-bottom:14px;
+  border-bottom:1px solid #e5dfcb;
+}
+.main>header h1{color:var(--fv-deep)}
+.month-head{
+  background:linear-gradient(115deg,var(--fv-cream) 0%,var(--fv-cream-pale) 100%);
+  border:1px solid #e3d6af;
+  box-shadow:0 3px 14px #2b3c5310;
+}
+.month-nav h2{color:var(--fv-deep)}
+.card,.stats div,.monitor-toolbar{
+  background:#fff;
+  border-color:var(--fv-border);
+  box-shadow:0 2px 12px #243f6308;
+}
+.card-header{border-bottom-color:#e8e4d7}
+.card-header h3{color:var(--fv-deep)}
+.stats b,.monitor-stat strong{color:var(--fv-navy)}
+.chip{
+  background:var(--fv-cream-pale);
+  color:var(--fv-deep);
+  border:1px solid #efe1bb;
+}
+.role-row small{color:#80653b}
+.role-row select{box-shadow:0 1px 2px #1c314d08}
+.hours{border-top-color:#e8e4d7}
+.member{border-bottom-color:#ebe9e1}
+.member small,.share-person-info small,.monitor-task-content small{color:var(--fv-slate)}
+.share-person,.monitor-task{border-top-color:#e7e5df}
+.share-link,.share-link-display{
+  background:var(--fv-cream-pale);
+  border-color:#e6d9bb;
+  color:var(--fv-deep);
+}
+.share-link:hover{background:var(--fv-cream)}
+.share-link-display a{color:var(--fv-navy)}
+.monitor-stat{
+  background:#fff;
+  border-color:var(--fv-border);
+  color:var(--fv-slate);
+}
+.monitor-stat.active{
+  background:var(--fv-cream-pale);
+  border-color:var(--fv-navy);
+  color:var(--fv-deep);
+}
+.monitor-toolbar{background:#fffaf0}
+.monitor-status.status-confirmed{background:#e8f5ed;color:#236741}
+.monitor-status.status-pending{background:#fff2d6;color:#725319}
+.monitor-status.status-change_requested{background:#fdece7;color:#87493b}
+.reminder-preview{background:var(--fv-cream-pale);border-color:#e7d8b8}
+.reminder-message{background:#fff;border-color:#e6e2d6}
+.meeting-focus{
+  outline:3px solid #d1aa63;
+  box-shadow:0 8px 25px #9a7a3822;
+}
+.replacement-notice,.print-warning{
+  background:var(--fv-cream-pale);
+  color:#67532e;
+  border-color:#e5ca91;
+}
+footer{color:#687888}
+
+.login{
+  background:linear-gradient(115deg,var(--fv-deep) 0%,var(--fv-navy) 49.8%,#f0e2b9 50%,#f8f6ee 100%);
+}
+.login-card{
+  border:1px solid #efe5cc;
+  box-shadow:0 16px 46px #1c314d30;
+}
+.login-card h1{color:var(--fv-deep)}
+.login-card .eyebrow{color:var(--fv-coral-deep)}
+.response-page{background:var(--fv-canvas);color:var(--fv-ink)}
+.response-brand{
+  background:var(--fv-navy);
+  border-bottom:3px solid #dfbf7d;
+}
+.response-brand strong{color:white}
+.response-brand small{color:#f9e3b2}
+.response-task h2{color:var(--fv-deep)}
+.response-change{border:1px solid #ebe1c6}
+
+/* PDF et aperçu : bleu marine, crème discret, logo bordeaux et or préservé. */
+.print-page{background:white;color:var(--fv-ink)}
+.print-header{border-bottom-color:#d6b56f}
+.print-header h1,.print-section h2{color:var(--fv-navy)}
+.print-kicker{color:var(--fv-coral-deep)}
+.print-header p:last-child{color:var(--fv-slate)}
+.print-back{color:var(--fv-navy)}
+.print-section-head p{color:var(--fv-slate)}
+.print-table{border-color:#d9dedf}
+.print-table thead th{
+  background:var(--fv-navy);
+  color:#fff;
+  border-color:var(--fv-navy);
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+}
+.print-table tbody tr:nth-child(even){
+  background:var(--fv-cream-pale);
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+}
+.print-table tbody th{color:var(--fv-deep)}
+.print-table th,.print-table td{border-color:#dce1df}
+.print-table small{color:var(--fv-slate)}
+.print-table em{color:#8f5b25}
+.print-footer{color:var(--fv-slate);border-top-color:#e6dfcc}
+.print-warning{border-left:4px solid #d1ad66}
+@media print{
+  :root{background:#fff}
+  html,body{background:#fff!important}
+  .print-page{background:#fff!important;color:#202b39!important}
+  .print-table thead th{background:var(--fv-navy)!important;color:white!important}
+  .print-table tbody tr:nth-child(even){background:var(--fv-cream-pale)!important}
+  .print-action,.print-toolbar{display:none!important}
+  .print-header{border-bottom-color:#d6b56f!important}
+}
+@media(max-width:720px){
+  .sidebar{border-right:0;border-bottom:3px solid #e6d39e}
+  .main>header{padding-bottom:10px}
+}
