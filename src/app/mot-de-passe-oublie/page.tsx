@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import AssemblyLogo from "@/components/AssemblyLogo";
 import {useEffect, useState, type FormEvent} from "react";
 import {createClient} from "@/lib/supabase/browser";
 
@@ -29,7 +30,7 @@ export default function MotDePasseOublie() {
     finally {setBusy(false);}
   }
   return <main className="login"><section className="login-card">
-    <div className="brand-mark">PA</div>
+    <AssemblyLogo className="login-logo"/>
     <p className="eyebrow">Sécurité du compte</p>
     <h1>Mot de passe oublié</h1>
     {sent?<p role="status" className="alert success">Si un compte correspond à cette adresse et si l'envoi est autorisé, un e-mail de réinitialisation arrivera. Vérifie aussi les spams.</p>:

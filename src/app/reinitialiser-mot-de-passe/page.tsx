@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import AssemblyLogo from "@/components/AssemblyLogo";
 import {useEffect,useMemo,useState,type FormEvent} from "react";
 import {useRouter} from "next/navigation";
 import {createClient} from "@/lib/supabase/browser";
@@ -40,7 +41,7 @@ export default function ReinitialiserMotDePasse() {
     finally {setBusy(false);}
   }
   return <main className="login"><section className="login-card">
-    <div className="brand-mark">PA</div><p className="eyebrow">Sécurité du compte</p>
+    <AssemblyLogo className="login-logo"/><p className="eyebrow">Sécurité du compte</p>
     <h1>Choisir un nouveau mot de passe</h1>
     {checking?<p>Vérification du lien sécurisé…</p>:!authorized?
       <><p className="alert error" role="alert">Lien invalide ou expiré.</p>

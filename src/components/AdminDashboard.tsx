@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/browser";
+import AssemblyLogo from "@/components/AssemblyLogo";
 import ShareCenter from "@/components/ShareCenter";
 import ResponseOverview from "@/components/ResponseOverview";
 import { generateMeetings, monthStart, nextMonth, formatFrenchDate, formatTime, ROLE_BY_KIND, ROLE_LABELS, type RoleKey, type MeetingKind } from "@/lib/planning";
@@ -215,7 +216,7 @@ export default function AdminDashboard({userEmail}:{userEmail:string}){
   const title=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(Date.UTC(year,month,1)));
 
   return <div className="layout">
-    <aside className="sidebar"><div className="sidebar-brand"><span className="brand-mark">PA</span><div><b>Planning Assemblée</b><small className="assembly-name">FOI VICTORIEUSE</small><small>Administration</small></div></div>
+    <aside className="sidebar"><div className="sidebar-brand"><AssemblyLogo className="sidebar-logo"/><div><b>Planning Assemblée</b><small className="assembly-name">FOI VICTORIEUSE</small><small>Administration</small></div></div>
       <nav className="nav">
         <button className={tab==="planning"?"selected":""} onClick={()=>setTab("planning")}>▦ Planning mensuel</button>
         <button className={tab==="members"?"selected":""} onClick={()=>setTab("members")}>♙ Intervenants</button>

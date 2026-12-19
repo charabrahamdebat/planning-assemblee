@@ -2,6 +2,7 @@ import {redirect} from "next/navigation";
 import {createClient} from "@/lib/supabase/server";
 import {formatFrenchDate,formatTime,ROLE_BY_KIND,ROLE_LABELS,type MeetingKind,type RoleKey} from "@/lib/planning";
 import PrintPlanningButton from "@/components/PrintPlanningButton";
+import AssemblyLogo from "@/components/AssemblyLogo";
 
 export const dynamic="force-dynamic";
 type Meeting={id:string;meeting_date:string;meeting_kind:MeetingKind;starts_at:string;ends_at:string;ends_next_day:boolean;cancelled:boolean};
@@ -73,7 +74,7 @@ export default async function PlanningImprimable({searchParams}:{searchParams:Pr
    <PrintPlanningButton/>
   </div>
   <header className="print-header">
-   <div className="print-mark">PA</div>
+   <AssemblyLogo className="print-logo"/>
    <div><p className="print-kicker">Planning Assemblée</p>
     <h1>FOI VICTORIEUSE</h1>
     <p>Programme des cultes · <span className="print-month">{moisLong}</span></p>

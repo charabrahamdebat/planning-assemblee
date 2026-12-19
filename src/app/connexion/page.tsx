@@ -1,6 +1,7 @@
 "use client";
 import { Suspense, useState, type FormEvent } from "react";
 import Link from "next/link";
+import AssemblyLogo from "@/components/AssemblyLogo";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/browser";
 function Formulaire(){
@@ -14,7 +15,7 @@ function Formulaire(){
     if(error){setError("Connexion impossible. Vérifie les identifiants.");return;}
     router.replace("/administration");router.refresh();
   }
-  return <main className="login"><section className="login-card"><div className="brand-mark">PA</div><p className="eyebrow">Espace administrateur</p>
+  return <main className="login"><section className="login-card"><AssemblyLogo className="login-logo"/><p className="eyebrow">Espace administrateur</p>
     <h1>Planning Assemblée</h1><p className="muted">Organise les réunions du vendredi et du dimanche.</p>
     <form onSubmit={submit} className="stack">
       <label>Adresse e-mail<input type="email" autoComplete="username" value={email} onChange={e=>setEmail(e.target.value)} required/></label>

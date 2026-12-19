@@ -131,3 +131,32 @@
  .print-warning{font-size:9pt}
  a{text-decoration:none}
 }
+
+/* Identité de l'assemblée : logo rouge, blanc et lumière dorée. */
+.assembly-logo{display:block;flex-shrink:0;object-fit:contain;aspect-ratio:1/1;border-radius:50%;background:#fff}
+.sidebar-logo{width:65px;height:65px}
+.login-logo{width:82px;height:82px;margin-bottom:20px}
+.response-logo{width:70px;height:70px}
+.print-logo{width:78px;height:78px}
+.sidebar{background:#54121a}
+.sidebar-brand{gap:12px}
+.sidebar-brand .assembly-name{color:#f0c67b!important}
+.sidebar-brand small,.bottom small{color:#ebc8c0}
+.nav button{color:#f9eae5}
+.nav button.selected,.nav button:hover{background:#89272b;color:#fff}
+.primary,.print-action{background:#981b22;color:white}
+.primary:hover,.print-action:hover{background:#7d121a}
+.login{background:linear-gradient(115deg,#59121d 0%,#b44546 50%,#f8f2ed 50%)}
+.eyebrow{color:#9e5e25}
+.login-card{box-shadow:0 15px 50px #42151d33}
+.print-header{border-bottom-color:#af1c22}
+.print-header h1,.print-section h2{color:#87151d}
+.print-kicker{color:#a16625}
+.print-table thead th{background:#fff2eb;color:#681922}
+.print-warning{background:#fff6e8;border-left-color:#b8863f;color:#704b19}
+.print-back{color:#8e2028}
+.print-footer{color:#79585b}
+.response-brand{background:#5b151c}
+.response-brand small{color:#f0c77e}
+.reminder-whatsapp{background:#e5f6e8}
+@media print{.assembly-logo{background:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}

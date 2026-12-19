@@ -1,5 +1,6 @@
 "use client";
 import {useCallback,useEffect,useMemo,useState} from "react";
+import AssemblyLogo from "@/components/AssemblyLogo";
 import {useParams} from "next/navigation";
 import {createClient} from "@/lib/supabase/browser";
 import {ROLE_LABELS,formatFrenchDate,type RoleKey} from "@/lib/planning";
@@ -25,7 +26,7 @@ export default function Repondre(){
   setBusy(false);
  }
  return <main className="response-page"><div className="response-shell">
-  <div className="response-brand"><div className="brand-mark">PA</div><div><strong>Planning Assemblée</strong><small>FOI VICTORIEUSE</small></div></div>
+  <div className="response-brand"><AssemblyLogo className="response-logo"/><div><strong>Planning Assemblée</strong><small>FOI VICTORIEUSE</small></div></div>
   <p className="eyebrow">Confirmation individuelle</p><h1>Mes responsabilités</h1>
   <p className="muted">Confirme tes disponibilités ou demande une modification. Seul l'administrateur peut approuver un changement.</p>
   {loading?<div className="card">Vérification du lien…</div>:error&&!info?<p className="alert error">{error} Demande un nouveau lien à l'administrateur.</p>:null}
